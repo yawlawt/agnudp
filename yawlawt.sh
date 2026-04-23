@@ -14,7 +14,7 @@ DOMAIN="eg.jueudp.com"
 PROTOCOL="udp"
 
 # UDP PORT
-UDP_PORT=":20000"
+UDP_PORT=":36712"
 
 # OBFS
 OBFS="yawvpn"
@@ -495,10 +495,10 @@ tpl_etc_hysteria_config_json() {
   "protocol": "$PROTOCOL",
   "cert": "/etc/hysteria/hysteria.server.crt",
   "key": "/etc/hysteria/hysteria.server.key",
-  "up": "100 Mbps",
-  "up_mbps": 100,
-  "down": "100 Mbps",
-  "down_mbps": 100,
+  "up": "4 Mbps",
+  "up_mbps": 4,
+  "down": "4 Mbps",
+  "down_mbps": 4,
   "disable_udp": false,
   "insecure": true,
   "obfs": "$OBFS",
