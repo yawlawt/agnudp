@@ -14,13 +14,13 @@ DOMAIN="eg.jueudp.com"
 PROTOCOL="udp"
 
 # UDP PORT
-UDP_PORT=":36712"
+UDP_PORT=":20000"
 
 # OBFS
-OBFS="agnudp"
+OBFS="yawvpn"
 
 # PASSWORDS
-PASSWORD="agnudp"
+PASSWORD="yawvpn"
 
 # Script paths
 SCRIPT_NAME="$(basename "$0")"
