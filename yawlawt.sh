@@ -17,10 +17,10 @@ PROTOCOL="udp"
 UDP_PORT=":36712"
 
 # OBFS
-OBFS="yawvpn"
+OBFS="ytplus"
 
 # PASSWORDS
-PASSWORD="yawvpn"
+PASSWORD="ytplus"
 
 # Script paths
 SCRIPT_NAME="$(basename "$0")"
@@ -495,10 +495,10 @@ tpl_etc_hysteria_config_json() {
   "protocol": "$PROTOCOL",
   "cert": "/etc/hysteria/hysteria.server.crt",
   "key": "/etc/hysteria/hysteria.server.key",
-  "up": "4 Mbps",
-  "up_mbps": 4,
-  "down": "4 Mbps",
-  "down_mbps": 4,
+  "up": "10 Mbps",
+  "up_mbps": 10,
+  "down": "10 Mbps",
+  "down_mbps": 10,
   "disable_udp": false,
   "insecure": true,
   "obfs": "$OBFS",
